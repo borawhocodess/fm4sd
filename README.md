@@ -196,6 +196,13 @@ not placed yet:
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
+  - epicl — [arxiv](https://arxiv.org/abs/2612.04473) — [braun et al. 2026]
+  - firepfn — [arxiv](https://arxiv.org/abs/2612.05628) — [koch et al. 2026]
+  - lattice — [arxiv](https://arxiv.org/abs/2612.02229) — [liu et al. 2026]
+  - tabular-selective-attention — [arxiv](https://arxiv.org/abs/2612.02222) — [prabakaran et al. 2026]
+  - coretab — [arxiv](https://arxiv.org/abs/2612.01168) — [zenkner et al. 2026]
+  - tabdiver — [arxiv](https://arxiv.org/abs/2611.37302) — [gu et al. 2026]
+  - on-device-tfm-context — [arxiv](https://arxiv.org/abs/2611.36830) — [luo et al. 2026]
   - cald — [arxiv](https://arxiv.org/abs/2611.34767) · [github](https://github.com/teivng/cald) — [nguyen et al. 2026]
   - large-payments-model — [arxiv](https://arxiv.org/abs/2611.15814) — [raman et al. 2026]
   - seldon — [arxiv](https://arxiv.org/abs/2611.32257) — [angebault et al. 2026]
@@ -380,7 +387,7 @@ not placed yet:
   - relcraft — [openreview](https://openreview.net/forum?id=QBvPMEK8Vf)
   - hgraphfm — [openreview](https://openreview.net/forum?id=8ya6lgk3Zt)
   - rama — [openreview](https://openreview.net/forum?id=oaPOjHKT4s)
-  - qcrp — [openreview](https://openreview.net/forum?id=88HAs7RtqH)
+  - qcrp — [arxiv](https://arxiv.org/abs/2611.33645) · [openreview](https://openreview.net/forum?id=88HAs7RtqH) — [lin et al. 2026]
   - universal-schema-rfm — [openreview](https://openreview.net/forum?id=lUusjOJd13)
   - why-tfms-relational — [arxiv](https://arxiv.org/abs/2611.02936) — [xu et al. 2026]
   - curriculummatters — [arxiv](https://arxiv.org/abs/2607.29120) — [abolhasani & ganapathy 2026]
@@ -405,6 +412,16 @@ not placed yet:
   - path-to-pfrm — [arxiv](https://arxiv.org/abs/2610.23073) — [abolhasani & ganapathy 2026]
 - time series
   - ci-proto — [arxiv](https://arxiv.org/abs/2611.16934) · [github](https://github.com/continuousintelligence/ci) — [berndt et al. 2026]
+  - grain — [arxiv](https://arxiv.org/abs/2612.05032) — [long et al. 2026]
+  - fit2mix — [arxiv](https://arxiv.org/abs/2612.04974) — [ao et al. 2026]
+  - ts-tokenization-laws — [arxiv](https://arxiv.org/abs/2612.05476) — [hu et al. 2026]
+  - ts-edit — [arxiv](https://arxiv.org/abs/2612.04835) — [achar et al. 2026]
+  - darl — [arxiv](https://arxiv.org/abs/2612.03928) — [bao et al. 2026]
+  - timecanary — [arxiv](https://arxiv.org/abs/2612.00890) — [han et al. 2026]
+  - cpss — [arxiv](https://arxiv.org/abs/2612.00100) — [naskar et al. 2026]
+  - hydrofm — [arxiv](https://arxiv.org/abs/2612.00328) — [bi et al. 2026]
+  - tsfm-pretraining-contamination — [arxiv](https://arxiv.org/abs/2611.35071) — [yang et al. 2026]
+  - rulix — [arxiv](https://arxiv.org/abs/2611.36076) — [saretzky et al. 2026]
   - covnovbench — [arxiv](https://arxiv.org/abs/2611.33732) — [pan et al. 2026]
   - c2lora-ts — [arxiv](https://arxiv.org/abs/2611.34206) — [li et al. 2026]
   - aurora-x — [arxiv](https://arxiv.org/abs/2609.31038) — [wu et al. 2026]
