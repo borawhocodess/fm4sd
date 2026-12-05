@@ -197,6 +197,7 @@ not placed yet:
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
+  - scprior — [biorxiv](https://www.biorxiv.org/content/10.64898/2026.11.29.770017v2) · [github](https://github.com/gigcell/scpfn) — [flotho et al. 2026]
   - rofe — [arxiv](https://arxiv.org/abs/2611.31049) — [qiao et al. 2026]
   - weightedpfn — [arxiv](https://arxiv.org/abs/2611.29789) — [xia et al. 2026]
   - tabact — [arxiv](https://arxiv.org/abs/2611.30889) — [xu et al. 2026]
@@ -480,6 +481,7 @@ not placed yet:
   - tsfm-identification — [arxiv](https://arxiv.org/abs/2610.08118) — [won 2026]
 - causal
   - causal-sensitivity-pfn — [arxiv](https://arxiv.org/abs/2605.10590) · [openreview](https://openreview.net/forum?id=LNDn6Nbr2h) — [javurek et al. 2026]
+  - mappfn — [arxiv](https://arxiv.org/abs/2601.21092) · [github](https://github.com/marvinsxtr/MapPFN) · [site](https://marvinsxtr.github.io/MapPFN/) — [sextro et al. 2026]
   - amortized-causal-discovery — [arxiv](https://arxiv.org/abs/2512.11840) — [sypniewski et al. 2025]
   - pfn-causal-simulation — [arxiv](https://arxiv.org/abs/2603.15928) — [mourao et al. 2026]
   - tscausalfm — [openreview](https://openreview.net/forum?id=CAaTQAfq7c) — [thumm et al. 2026]
