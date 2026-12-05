@@ -100,6 +100,7 @@ rm <id>.tar.gz
     - gift-eval — [arxiv](https://arxiv.org/abs/2410.10393) · [github](https://github.com/SalesforceAIResearch/gift-eval) — [aksu et al. 2024]
     - impermanent — [arxiv](https://arxiv.org/abs/2603.08707) · [github](https://github.com/TimeCopilot/impermanent) — [garza et al. 2026]
     - patch-tst — [arxiv](https://arxiv.org/abs/2211.14730) · [video](https://www.youtube.com/watch?v=Z3-NrohddJw) · [iclr](https://iclr.cc/virtual/2023/poster/10876) — [nie et al. 2023]
+    - chronos-3 — [blog](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language) — [chronos team 2026]
     - chronos-2 — [arxiv](https://arxiv.org/abs/2510.15821) · [video](https://www.youtube.com/watch?v=wSc76uFpFKg) · [video](https://www.youtube.com/watch?v=PeJReI9Sm0U) · [github](https://github.com/amazon-science/chronos-forecasting) — [ansari et al. 2025]
     - chronos — [arxiv](https://arxiv.org/abs/2403.07815) · [video](https://www.youtube.com/watch?v=EEZ6DefhCvE) · [video](https://www.youtube.com/watch?v=6eDVkNBxURo) · [tmlr](https://openreview.net/forum?id=gerNCVqqtR) · [github](https://github.com/amazon-science/chronos-forecasting) — [ansari et al. 2024]
     - panda — [arxiv](https://arxiv.org/abs/2505.13755) · [iclr](https://iclr.cc/virtual/2026/poster/10010755) · [github](https://github.com/abao1999/panda) — [lai et al. 2026]
