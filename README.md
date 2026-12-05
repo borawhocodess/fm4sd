@@ -196,6 +196,10 @@ not placed yet:
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
+  - rofe — [arxiv](https://arxiv.org/abs/2611.31049) — [qiao et al. 2026]
+  - weightedpfn — [arxiv](https://arxiv.org/abs/2611.29789) — [xia et al. 2026]
+  - tabact — [arxiv](https://arxiv.org/abs/2611.30889) — [xu et al. 2026]
+  - conditional-shapley-tfm — [arxiv](https://arxiv.org/abs/2602.09489) — [olsen & christensen 2026]
   - epicl — [arxiv](https://arxiv.org/abs/2612.04473) — [braun et al. 2026]
   - firepfn — [arxiv](https://arxiv.org/abs/2612.05628) — [koch et al. 2026]
   - lattice — [arxiv](https://arxiv.org/abs/2612.02229) — [liu et al. 2026]
@@ -251,7 +255,7 @@ not placed yet:
   - enterprisetabgap — [arxiv](https://arxiv.org/abs/2606.30452) — [kim et al. 2026]
   - gotabpfn — [arxiv](https://arxiv.org/abs/2606.05441) · [icml](https://proceedings.mlr.press/v306/habib26a.html) · [github](https://github.com/zadid6pretam/GOTabPFN) — [habib et al. 2026]
   - shapinggeometry — [openreview](https://openreview.net/forum?id=IYnHchzvYB) · [poster](https://www.humzahmerchant.com/posters/fmsd%202026%20poster.PNG) — [merchant et al. 2026]
-  - tabgenfm — [arxiv](https://arxiv.org/abs/2605.09424) · [openreview](https://openreview.net/forum?id=RcsaxrdpfE) — [jiang et al. 2026]
+  - tabforge — [arxiv](https://arxiv.org/abs/2605.09424) · [openreview](https://openreview.net/forum?id=s7BHCiG4IM) · [workshop](https://openreview.net/forum?id=RcsaxrdpfE) · [github](https://github.com/SilenceX12138/TabFORGE) — [jiang et al. 2026]
   - tabattnbench — [arxiv](https://arxiv.org/abs/2609.31306) · [openreview](https://openreview.net/forum?id=rwtcugrpDq) — [schambach et al. 2026]
   - tabshallow — [arxiv](https://arxiv.org/abs/2610.13253) · [openreview](https://openreview.net/forum?id=kCnZUf1VYC) — [cannistraci & vogt 2026]
   - tabbarrier — [arxiv](https://arxiv.org/abs/2606.29091) · [openreview](https://openreview.net/forum?id=TUYc2XUdwz) — [klein & hoffart 2026]
@@ -365,6 +369,7 @@ not placed yet:
   - context-budgeting-churn — [ieee](https://ieeexplore.ieee.org/document/11755932) — [sika et al. 2026]
 - relational
   - onebm — [arxiv](https://arxiv.org/abs/1706.00327) — [lam et al. 2017]
+  - brace — [arxiv](https://arxiv.org/abs/2611.37669) · [github](https://github.com/AI4DataSynth/BRACE) — [wei et al. 2026]
   - moregt — [arxiv](https://arxiv.org/abs/2611.18315) — [madhu et al. 2026]
   - rfm-context-window — [arxiv](https://arxiv.org/abs/2609.00460) — [correa & azevedo 2026]
   - universal-row-encoder — [arxiv](https://arxiv.org/abs/2606.21434) — [peleška & šír 2026]
@@ -560,6 +565,7 @@ not placed yet:
 - tfm-survey — [site](https://tfm-survey.com)
 - tabularfoundationmodels-guide — [site](https://tabularfoundationmodels.com)
 - tfms-under-the-hood — [blog](https://www.dennisloevlie.com/blog/tabular-foundation-models-under-the-hood/) — [loevlie 2026]
+- tfm-openness — [blog](https://www.probabl.ai/blog/tfms-gradient-of-openness/) — [varoquaux & osborne 2026]
 - awesome-tfms — [github](https://github.com/jxucoder/Awesome-Tabular-Foundation-Models)
 - paperswithcode-tabular — [site](https://paperswithcode.co/tasks/tabular-learning)
 - data-foundry — [site](https://tabarena.github.io/data-foundry/) · [skills](https://github.com/TabArena/data-foundry/tree/main/.claude/skills)
