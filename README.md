@@ -143,6 +143,7 @@ not placed yet:
 
 - general
   - model-carving — [arxiv](https://arxiv.org/abs/2611.27962) · [site](https://kadenzheng.com/model-carving/) — [zheng & sharma 2026]
+  - context-aware-lc-pfn — [arxiv](https://arxiv.org/abs/2612.07730) — [yan et al. 2026]
   - semiparametric-transformers — [arxiv](https://arxiv.org/abs/2611.27666) — [yan et al. 2026]
   - icicle — [arxiv](https://arxiv.org/abs/2611.24469) — [fredsgaard et al. 2026]
   - training-forensics — [x](https://x.com/alapanchaudhuri/status/2121439269772492848) — [chaudhuri 2026]
@@ -419,6 +420,8 @@ not placed yet:
   - path-to-pfrm — [arxiv](https://arxiv.org/abs/2610.23073) — [abolhasani & ganapathy 2026]
 - time series
   - ci-proto — [arxiv](https://arxiv.org/abs/2611.16934) · [github](https://github.com/continuousintelligence/ci) — [berndt et al. 2026]
+  - usecast — [arxiv](https://arxiv.org/abs/2612.07139) — [piao et al. 2026]
+  - rulecast — [arxiv](https://arxiv.org/abs/2612.07602) — [piao et al. 2026]
   - grain — [arxiv](https://arxiv.org/abs/2612.05032) — [long et al. 2026]
   - fit2mix — [arxiv](https://arxiv.org/abs/2612.04974) — [ao et al. 2026]
   - ts-tokenization-laws — [arxiv](https://arxiv.org/abs/2612.05476) — [hu et al. 2026]
