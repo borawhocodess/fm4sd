@@ -144,6 +144,7 @@ not placed yet:
 - general
   - model-carving — [arxiv](https://arxiv.org/abs/2611.27962) · [site](https://kadenzheng.com/model-carving/) — [zheng & sharma 2026]
   - context-aware-lc-pfn — [arxiv](https://arxiv.org/abs/2612.07730) — [yan et al. 2026]
+  - bigquery-foundation-models — [arxiv](https://arxiv.org/abs/2612.03125) — [chen et al. 2026]
   - semiparametric-transformers — [arxiv](https://arxiv.org/abs/2611.27666) — [yan et al. 2026]
   - icicle — [arxiv](https://arxiv.org/abs/2611.24469) — [fredsgaard et al. 2026]
   - training-forensics — [x](https://x.com/alapanchaudhuri/status/2121439269772492848) — [chaudhuri 2026]
