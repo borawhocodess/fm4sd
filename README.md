@@ -198,6 +198,7 @@ not placed yet:
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
+  - robustness-from-prior — [arxiv](https://arxiv.org/abs/2612.12150) — [li 2026]
   - scprior — [biorxiv](https://www.biorxiv.org/content/10.64898/2026.11.29.770017v2) · [github](https://github.com/gigcell/scpfn) — [flotho et al. 2026]
   - rofe — [arxiv](https://arxiv.org/abs/2611.31049) — [qiao et al. 2026]
   - weightedpfn — [arxiv](https://arxiv.org/abs/2611.29789) — [xia et al. 2026]
@@ -372,6 +373,7 @@ not placed yet:
   - context-budgeting-churn — [ieee](https://ieeexplore.ieee.org/document/11755932) — [sika et al. 2026]
 - relational
   - onebm — [arxiv](https://arxiv.org/abs/1706.00327) — [lam et al. 2017]
+  - hat-gpt-s — [arxiv](https://arxiv.org/abs/2612.13142) — [haneczok et al. 2026]
   - brace — [arxiv](https://arxiv.org/abs/2611.37669) · [github](https://github.com/AI4DataSynth/BRACE) — [wei et al. 2026]
   - moregt — [arxiv](https://arxiv.org/abs/2611.18315) — [madhu et al. 2026]
   - rfm-context-window — [arxiv](https://arxiv.org/abs/2609.00460) — [correa & azevedo 2026]
@@ -420,6 +422,8 @@ not placed yet:
   - path-to-pfrm — [arxiv](https://arxiv.org/abs/2610.23073) — [abolhasani & ganapathy 2026]
 - time series
   - ci-proto — [arxiv](https://arxiv.org/abs/2611.16934) · [github](https://github.com/continuousintelligence/ci) — [berndt et al. 2026]
+  - timeh2o — [arxiv](https://arxiv.org/abs/2612.13597) — [murray et al. 2026]
+  - ts-icl-v2 — [arxiv](https://arxiv.org/abs/2612.13610) — [le naour et al. 2026]
   - usecast — [arxiv](https://arxiv.org/abs/2612.07139) — [piao et al. 2026]
   - rulecast — [arxiv](https://arxiv.org/abs/2612.07602) — [piao et al. 2026]
   - grain — [arxiv](https://arxiv.org/abs/2612.05032) — [long et al. 2026]
