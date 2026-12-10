@@ -198,6 +198,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - tipbo — [arxiv](https://arxiv.org/abs/2612.14220) — [wang et al. 2026]
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
   - robustness-from-prior — [arxiv](https://arxiv.org/abs/2612.12150) — [li 2026]
   - scprior — [biorxiv](https://www.biorxiv.org/content/10.64898/2026.11.29.770017v2) · [github](https://github.com/gigcell/scpfn) — [flotho et al. 2026]
@@ -373,6 +374,7 @@ not placed yet:
   - ticl3 — [arxiv](https://arxiv.org/abs/2610.39506) — [eisenberg et al. 2026]
   - context-budgeting-churn — [ieee](https://ieeexplore.ieee.org/document/11755932) — [sika et al. 2026]
 - relational
+  - sdgym — [arxiv](https://arxiv.org/abs/2612.13814) — [alnegheimish et al. 2026]
   - onebm — [arxiv](https://arxiv.org/abs/1706.00327) — [lam et al. 2017]
   - hat-gpt-s — [arxiv](https://arxiv.org/abs/2612.13142) — [haneczok et al. 2026]
   - brace — [arxiv](https://arxiv.org/abs/2611.37669) · [github](https://github.com/AI4DataSynth/BRACE) — [wei et al. 2026]
