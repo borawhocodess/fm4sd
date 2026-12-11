@@ -198,6 +198,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - pfn-fault-diagnosis — [doi](https://doi.org/10.3390/electronics15225356) — [abonyi 2026]
   - tipbo — [arxiv](https://arxiv.org/abs/2612.14220) — [wang et al. 2026]
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
   - robustness-from-prior — [arxiv](https://arxiv.org/abs/2612.12150) — [li 2026]
