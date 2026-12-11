@@ -30,6 +30,7 @@ rm <id>.tar.gz
   - tabpfn 2.5 — [arxiv](https://arxiv.org/abs/2511.08667) · [video](https://www.youtube.com/watch?v=IpqBLWueeog) — [grinsztajn et al. 2025]
   - tabpfn-3 — [arxiv](https://arxiv.org/abs/2605.13986) — [grinsztajn et al. 2026]
   - tabpfn-3.5 — [arxiv](https://arxiv.org/abs/2609.17895) — [jäger et al. 2026]
+  - tabpfn-4 — [release](https://priorlabs.ai/blog-posts/tabpfn-4) · [technical preview](https://priorlabs.ai/technical-reports/tabpfn-4-preview) — [prior labs 2026]
   - real-tabpfn — [arxiv](https://arxiv.org/abs/2507.03971) — [garg et al. 2025]
   - drifttabpfn — [arxiv](https://arxiv.org/abs/2411.10634) · [neurips](https://proceedings.neurips.cc/paper_files/paper/2024/hash/b2e2774c8e76afe191b5bf518f5cb727-Abstract-Conference.html) · [github](https://github.com/automl/Drift-Resilient_TabPFN) — [helli et al. 2024]
   - nanotabpfn — [arxiv](https://arxiv.org/abs/2511.03634) · [github](https://github.com/automl/nanoTabPFN) — [pfefferle et al. 2025]
@@ -198,6 +199,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - lightpfn-2 — [report](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) · [github](https://github.com/GioOtto/LightPFN)
   - tfa — [arxiv](https://arxiv.org/abs/2612.17238) — [yin et al. 2026]
   - raman-preprocessing — [arxiv](https://arxiv.org/abs/2612.15816) — [koddenbrock et al. 2026]
   - pfn-fault-diagnosis — [doi](https://doi.org/10.3390/electronics15225356) — [abonyi 2026]
@@ -212,7 +214,7 @@ not placed yet:
   - epicl — [arxiv](https://arxiv.org/abs/2612.04473) — [braun et al. 2026]
   - firepfn — [arxiv](https://arxiv.org/abs/2612.05628) — [koch et al. 2026]
   - lattice — [arxiv](https://arxiv.org/abs/2612.02229) — [liu et al. 2026]
-  - tabular-selective-attention — [arxiv](https://arxiv.org/abs/2612.02222) — [prabakaran et al. 2026]
+  - tabular-selective-attention — [arxiv](https://arxiv.org/abs/2612.02222) · [github](https://github.com/daniallegue/TSA) — [prabakaran et al. 2026]
   - coretab — [arxiv](https://arxiv.org/abs/2612.01168) — [zenkner et al. 2026]
   - tabdiver — [arxiv](https://arxiv.org/abs/2611.37302) — [gu et al. 2026]
   - on-device-tfm-context — [arxiv](https://arxiv.org/abs/2611.36830) — [luo et al. 2026]
