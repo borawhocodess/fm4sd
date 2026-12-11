@@ -198,6 +198,8 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - tfa — [arxiv](https://arxiv.org/abs/2612.17238) — [yin et al. 2026]
+  - raman-preprocessing — [arxiv](https://arxiv.org/abs/2612.15816) — [koddenbrock et al. 2026]
   - pfn-fault-diagnosis — [doi](https://doi.org/10.3390/electronics15225356) — [abonyi 2026]
   - tipbo — [arxiv](https://arxiv.org/abs/2612.14220) — [wang et al. 2026]
   - megatabicl — [openreview](https://openreview.net/forum?id=WfamdVi3VV) — [kaushal et al. 2026]
@@ -425,6 +427,7 @@ not placed yet:
   - wikidbs — [neurips](https://proceedings.neurips.cc/paper_files/paper/2024/file/4847447cae911dde321ca19afe7d8707-Paper-Datasets_and_Benchmarks_Track.pdf) — [vogel et al. 2024]
   - path-to-pfrm — [arxiv](https://arxiv.org/abs/2610.23073) — [abolhasani & ganapathy 2026]
 - time series
+  - in-context-forecasting-limits — [arxiv](https://arxiv.org/abs/2510.09776v2) — [zhou et al. 2026]
   - ci-proto — [arxiv](https://arxiv.org/abs/2611.16934) · [github](https://github.com/continuousintelligence/ci) — [berndt et al. 2026]
   - timeh2o — [arxiv](https://arxiv.org/abs/2612.13597) — [murray et al. 2026]
   - ts-icl-v2 — [arxiv](https://arxiv.org/abs/2612.13610) — [le naour et al. 2026]
