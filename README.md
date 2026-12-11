@@ -199,6 +199,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - tabrun — [github](https://github.com/m-herre/tabrun) — [herre 2026]
   - lightpfn-2 — [report](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) · [github](https://github.com/GioOtto/LightPFN)
   - tfa — [arxiv](https://arxiv.org/abs/2612.17238) — [yin et al. 2026]
   - raman-preprocessing — [arxiv](https://arxiv.org/abs/2612.15816) — [koddenbrock et al. 2026]
