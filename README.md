@@ -63,6 +63,7 @@ rm <id>.tar.gz
   - exaonetabular — [arxiv](https://arxiv.org/abs/2608.25774) · [github](https://github.com/LGAI-Research/EXAONE-Tabular) — [eo et al. 2026]
   - xiaomi-tabldm — [arxiv](https://arxiv.org/abs/2609.03880) · [github](https://github.com/xiaomi-research/xiaomi-tabldm) — [team et al. 2026]
   - causilo — [arxiv](https://arxiv.org/abs/2609.22866) · [github](https://github.com/nums-ai/causilo) — [cho et al. 2026]
+  - causilo-1.5 — [arxiv](https://arxiv.org/abs/2612.08668) — [jeong et al. 2026]
   - aplr — [github](https://github.com/ottenbreit-data-science/aplr)
   - tfm-agents-humans — [pdf](https://ir.cwi.nl/pub/36086/36086.pdf) — [cong et al. 2025]
   - kumo-tabular — [arxiv](https://arxiv.org/abs/2611.23001) · [blog](https://huggingface.co/blog/nvidia/kumo-tabular) · [github](https://github.com/NVIDIA/structured-data-models) — [qu et al. 2026]
@@ -201,6 +202,9 @@ not placed yet:
 - tabular
   - tabrun — [github](https://github.com/m-herre/tabrun) — [herre 2026]
   - lightpfn-2 — [report](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) · [github](https://github.com/GioOtto/LightPFN)
+  - tabular-language-predictor — [arxiv](https://arxiv.org/abs/2612.11190) — [kothapalli et al. 2026]
+  - tables-as-graphs — [arxiv](https://arxiv.org/abs/2612.11366) — [geimer et al. 2026]
+  - federated-learning-vs-tabpfn — [arxiv](https://arxiv.org/abs/2612.08752) — [nicolaas & goel 2026]
   - tfa — [arxiv](https://arxiv.org/abs/2612.17238) — [yin et al. 2026]
   - raman-preprocessing — [arxiv](https://arxiv.org/abs/2612.15816) — [koddenbrock et al. 2026]
   - pfn-fault-diagnosis — [doi](https://doi.org/10.3390/electronics15225356) — [abonyi 2026]
