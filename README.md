@@ -201,6 +201,7 @@ not placed yet:
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
   - tabrun — [github](https://github.com/m-herre/tabrun) — [herre 2026]
+  - outlier-logic-circuits — [arxiv](https://arxiv.org/abs/2612.17774) — [katzke et al. 2026]
   - vesper — [arxiv](https://arxiv.org/abs/2612.12720) — [yamamoto & isozaki 2026]
   - lightpfn-2 — [report](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) · [github](https://github.com/GioOtto/LightPFN)
   - tabular-language-predictor — [arxiv](https://arxiv.org/abs/2612.11190) — [kothapalli et al. 2026]
