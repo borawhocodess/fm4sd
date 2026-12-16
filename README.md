@@ -388,6 +388,8 @@ not placed yet:
   - ticl3 — [arxiv](https://arxiv.org/abs/2610.39506) — [eisenberg et al. 2026]
   - context-budgeting-churn — [ieee](https://ieeexplore.ieee.org/document/11755932) — [sika et al. 2026]
 - relational
+  - srp — [arxiv](https://arxiv.org/abs/2612.23023) — [hu et al. 2026]
+  - neogfm — [arxiv](https://arxiv.org/abs/2612.25112) — [shi & clemedtson 2026]
   - sdgym — [arxiv](https://arxiv.org/abs/2612.13814) — [alnegheimish et al. 2026]
   - onebm — [arxiv](https://arxiv.org/abs/1706.00327) — [lam et al. 2017]
   - hat-gpt-s — [arxiv](https://arxiv.org/abs/2612.13142) — [haneczok et al. 2026]
@@ -438,6 +440,8 @@ not placed yet:
   - wikidbs — [neurips](https://proceedings.neurips.cc/paper_files/paper/2024/file/4847447cae911dde321ca19afe7d8707-Paper-Datasets_and_Benchmarks_Track.pdf) — [vogel et al. 2024]
   - path-to-pfrm — [arxiv](https://arxiv.org/abs/2610.23073) — [abolhasani & ganapathy 2026]
 - time series
+  - saturn — [arxiv](https://arxiv.org/abs/2612.23735) — [maggioni et al. 2026]
+  - ask-twice — [arxiv](https://arxiv.org/abs/2612.23306) — [poludnyakov & zaytsev 2026]
   - in-context-forecasting-limits — [arxiv](https://arxiv.org/abs/2510.09776v2) — [zhou et al. 2026]
   - ci-proto — [arxiv](https://arxiv.org/abs/2611.16934) · [github](https://github.com/continuousintelligence/ci) — [berndt et al. 2026]
   - timeh2o — [arxiv](https://arxiv.org/abs/2612.13597) — [murray et al. 2026]
