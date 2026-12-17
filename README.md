@@ -510,6 +510,10 @@ not placed yet:
   - turkforecast — [github](https://github.com/Verm1lion/turkforecast-fm-chronos2-lora-v1)
   - tsfm-identification — [arxiv](https://arxiv.org/abs/2610.08118) — [won 2026]
 - causal
+  - varsortability — [arxiv](https://arxiv.org/abs/2102.13647) · [neurips](https://papers.nips.cc/paper_files/paper/2021/hash/e987eff4a7c7b7e580d659feb6f60c1a-Abstract.html) — [reisach et al. 2021]
+  - r2-sortability — [arxiv](https://arxiv.org/abs/2303.18211) · [neurips](https://proceedings.neurips.cc/paper_files/paper/2023/hash/027e86facfe7c1ea52ca1fca7bc1402b-Abstract.html) · [code](https://causaldisco.github.io/CausalDisco/) — [reisach et al. 2023]
+  - random-dag-sorting — [arxiv](https://arxiv.org/abs/2605.06288) — [reisach et al. 2026]
+  - time-in-causal-dags — [arxiv](https://arxiv.org/abs/2501.19311) — [reisach et al. 2026]
   - causal-sensitivity-pfn — [arxiv](https://arxiv.org/abs/2605.10590) · [openreview](https://openreview.net/forum?id=LNDn6Nbr2h) — [javurek et al. 2026]
   - mappfn — [arxiv](https://arxiv.org/abs/2601.21092) · [github](https://github.com/marvinsxtr/MapPFN) · [site](https://marvinsxtr.github.io/MapPFN/) — [sextro et al. 2026]
   - amortized-causal-discovery — [arxiv](https://arxiv.org/abs/2512.11840) — [sypniewski et al. 2025]
