@@ -378,7 +378,7 @@ not placed yet:
   - tabrelibench — [arxiv](https://arxiv.org/abs/2610.13654) — [zhao et al. 2026]
   - retrospective-inference — [arxiv](https://arxiv.org/abs/2610.10317) — [cai et al. 2026]
   - privtab — [arxiv](https://arxiv.org/abs/2610.10068) — [alrawajfeh et al. 2026]
-  - recurrent-icl — [arxiv](https://arxiv.org/abs/2610.14998) — [vaidhya et al. 2026]
+  - tab-loop — [arxiv](https://arxiv.org/abs/2610.14998) — [vaidhya et al. 2026]
   - orionmoe — [arxiv](https://arxiv.org/abs/2610.20418) · [github](https://github.com/Lexsi-Labs/OrionMoE) — [bouadi et al. 2026]
   - tabgift — [arxiv](https://arxiv.org/abs/2610.16990) — [li et al. 2026]
   - tabmosaic — [arxiv](https://arxiv.org/abs/2610.15699) — [kim et al. 2026]
@@ -526,9 +526,9 @@ not placed yet:
   - tsfm-identification — [arxiv](https://arxiv.org/abs/2610.08118) — [won 2026]
 - causal
   - varsortability — [arxiv](https://arxiv.org/abs/2102.13647) · [neurips](https://papers.nips.cc/paper_files/paper/2021/hash/e987eff4a7c7b7e580d659feb6f60c1a-Abstract.html) — [reisach et al. 2021]
-  - r2-sortability — [arxiv](https://arxiv.org/abs/2303.18211) · [neurips](https://proceedings.neurips.cc/paper_files/paper/2023/hash/027e86facfe7c1ea52ca1fca7bc1402b-Abstract.html) · [code](https://causaldisco.github.io/CausalDisco/) — [reisach et al. 2023]
+  - r2-sortability — [arxiv](https://arxiv.org/abs/2303.18211) · [neurips](https://proceedings.neurips.cc/paper_files/paper/2023/hash/027e86facfe7c1ea52ca1fca7bc1402b-Abstract.html) · [site](https://causaldisco.github.io/CausalDisco/) — [reisach et al. 2023]
   - random-dag-sorting — [arxiv](https://arxiv.org/abs/2605.06288) — [reisach et al. 2026]
-  - time-in-causal-dags — [arxiv](https://arxiv.org/abs/2501.19311) — [reisach et al. 2026]
+  - time-in-causal-dags — [arxiv](https://arxiv.org/abs/2501.19311) · [doi](https://doi.org/10.1017/psa.2026.10216) — [reisach et al. 2026]
   - causal-sensitivity-pfn — [arxiv](https://arxiv.org/abs/2605.10590) · [openreview](https://openreview.net/forum?id=LNDn6Nbr2h) — [javurek et al. 2026]
   - mappfn — [arxiv](https://arxiv.org/abs/2601.21092) · [github](https://github.com/marvinsxtr/MapPFN) · [site](https://marvinsxtr.github.io/MapPFN/) — [sextro et al. 2026]
   - amortized-causal-discovery — [arxiv](https://arxiv.org/abs/2512.11840) — [sypniewski et al. 2025]
@@ -614,7 +614,7 @@ not placed yet:
 - mechinterpworkshop — [site](https://mechinterpworkshop.com)
 - tada2026 — [site](https://tabular-data-analysis.github.io/tada2026/)
 - fsml2026 — [site](https://fsml-ims-workshop.org)
-- tfm-survey — [site](https://tfm-survey.com)
+- tfm-survey — [site](https://tfm-survey.org)
 - tabularfoundationmodels-guide — [site](https://tabularfoundationmodels.com)
 - tfms-under-the-hood — [blog](https://www.dennisloevlie.com/blog/tabular-foundation-models-under-the-hood/) — [loevlie 2026]
 - tfm-openness — [blog](https://www.probabl.ai/blog/tfms-gradient-of-openness/) — [varoquaux & osborne 2026]
