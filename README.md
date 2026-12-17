@@ -622,3 +622,5 @@ not placed yet:
 - paperswithcode-tabular — [site](https://paperswithcode.co/tasks/tabular-learning)
 - data-foundry — [site](https://tabarena.github.io/data-foundry/) · [skills](https://github.com/TabArena/data-foundry/tree/main/.claude/skills)
 - iclr-2027-scores — [site](https://shiqiangw.github.io/iclr-2027-scores/)
+- writing-guide — [github](https://github.com/zlab-princeton-internal/writing-guide) — [liu 2026]
+- figure-guide — [github](https://github.com/zlab-princeton-internal/figure-guide) — [liu 2026]
