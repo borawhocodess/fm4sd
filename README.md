@@ -203,6 +203,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - repeated-measurements — [arxiv](https://arxiv.org/abs/2610.16801) · [github](https://github.com/drizmiz/PFN-Repeated-Measurement-Supp) — [liu et al. 2026]
   - tabrun — [github](https://github.com/m-herre/tabrun) — [herre 2026]
   - outlier-logic-circuits — [arxiv](https://arxiv.org/abs/2612.17774) — [katzke et al. 2026]
   - vesper — [arxiv](https://arxiv.org/abs/2612.12720) — [yamamoto & isozaki 2026]
