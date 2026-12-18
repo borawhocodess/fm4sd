@@ -160,6 +160,8 @@ not placed yet:
   - adaptive-pfn — [openreview](https://openreview.net/forum?id=hGe8dX4HTW)
   - priorfuse — [openreview](https://openreview.net/forum?id=sZkIrOMTAS)
   - martingale — [arxiv](https://arxiv.org/abs/2103.15671) · [doi](https://doi.org/10.1093/jrsssb/qkad005) · [github](https://github.com/edfong/MP) — [fong et al. 2023]
+  - one-row-ahead — [arxiv](https://arxiv.org/abs/2612.26375) — [strebl & jahn 2026]
+  - martingale-coherence — [arxiv](https://arxiv.org/abs/2612.26212) — [cho & lee 2026]
   - pfnuq — [arxiv](https://arxiv.org/abs/2505.11325) — [nagler & rügamer 2025]
   - alberta-plan — [arxiv](https://arxiv.org/abs/2208.11173) — [sutton et al. 2022]
   - era-of-experience — [pdf](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
@@ -203,6 +205,7 @@ not placed yet:
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
 - tabular
+  - supervision-ladder — [arxiv](https://arxiv.org/abs/2612.28081) — [maringgele 2026]
   - tabpfn-wide — [arxiv](https://arxiv.org/abs/2510.06162) · [github](https://github.com/not-a-feature/TabPFN-Wide) — [kolberg et al. 2025]
   - mothernet — [arxiv](https://arxiv.org/abs/2312.08598) · [openreview](https://openreview.net/forum?id=6H4jRWKFc3) · [github](https://github.com/microsoft/ticl) — [müller et al. 2025]
   - gamformer — [arxiv](https://arxiv.org/abs/2410.04560) · [github](https://github.com/microsoft/ticl) — [müller et al. 2024]
