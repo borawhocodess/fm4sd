@@ -204,6 +204,7 @@ not placed yet:
   - against-all-likelihood — [arxiv](https://arxiv.org/abs/2611.09385v1) — [lopez-paz 2026]
   - checkpoint-forensics — [site](https://unemploymentlabs.com/checkpoint-forensics) · [github](https://github.com/macrogrants/checkpoint-forensics) — [depue 2026]
   - cram — [arxiv](https://arxiv.org/abs/2611.17309v1) · [github](https://github.com/Prefrontal-AI/CRAM) — [hoover et al. 2026]
+  - daisy — [arxiv](https://arxiv.org/abs/2611.32294) — [fan & jaggi 2026]
 - tabular
   - supervision-ladder — [arxiv](https://arxiv.org/abs/2612.28081) — [maringgele 2026]
   - tabpfn-wide — [arxiv](https://arxiv.org/abs/2510.06162) · [github](https://github.com/not-a-feature/TabPFN-Wide) — [kolberg et al. 2025]
