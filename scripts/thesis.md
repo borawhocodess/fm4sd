@@ -20,3 +20,9 @@ how humans take decisions?
   - whichever's more convincing
 - take decision
 - sometimes ensemble
+
+tctr: temporal causal tabular relational model
+
+moonshot 
+multimodal prediction
+open research prior labs
